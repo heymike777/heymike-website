@@ -1,0 +1,66 @@
+<svg width="1280" height="720" viewBox="0 0 1280 720" fill="none" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1280" y2="720" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#080A12"/>
+      <stop offset="0.55" stop-color="#101327"/>
+      <stop offset="1" stop-color="#17102A"/>
+    </linearGradient>
+    <radialGradient id="limeGlow" cx="0" cy="0" r="1" gradientTransform="translate(753 82) rotate(125) scale(499 499)" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#BAFF2E" stop-opacity="0.34"/>
+      <stop offset="1" stop-color="#BAFF2E" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="violetGlow" cx="0" cy="0" r="1" gradientTransform="translate(1096 596) rotate(-128) scale(430 430)" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#8948FF" stop-opacity="0.46"/>
+      <stop offset="1" stop-color="#8948FF" stop-opacity="0"/>
+    </radialGradient>
+    <filter id="shadow" x="720" y="45" width="550" height="670" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+      <feDropShadow dx="0" dy="26" stdDeviation="25" flood-color="#000" flood-opacity="0.55"/>
+    </filter>
+    <filter id="redGlow" x="50" y="35" width="185" height="95" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+      <feDropShadow dx="0" dy="8" stdDeviation="12" flood-color="#FF263E" flood-opacity="0.42"/>
+    </filter>
+    <clipPath id="photoClip"><rect x="808" y="86" width="402" height="548" rx="42"/></clipPath>
+  </defs>
+
+  <rect width="1280" height="720" fill="url(#bg)"/>
+  <rect width="1280" height="720" fill="url(#limeGlow)"/>
+  <rect width="1280" height="720" fill="url(#violetGlow)"/>
+
+  <g opacity="0.07" stroke="#FFFFFF">
+    <path d="M42 0V720M212 0V720M382 0V720M552 0V720M722 0V720M892 0V720M1062 0V720M1232 0V720"/>
+    <path d="M0 40H1280M0 210H1280M0 380H1280M0 550H1280"/>
+  </g>
+  <path d="M646 -48L811 768" stroke="#BAFF2E" stroke-width="52" stroke-linecap="round" opacity="0.09"/>
+  <path d="M703 -50L868 765" stroke="#FFFFFF" stroke-width="8" stroke-linecap="round" opacity="0.1"/>
+
+  <g filter="url(#redGlow)">
+    <rect x="72" y="58" width="136" height="48" rx="24" fill="#FF2E46"/>
+  </g>
+  <circle cx="98" cy="82" r="8" fill="white"/>
+  <text x="119" y="90" fill="white" font-family="Inter, Arial, sans-serif" font-size="25" font-weight="800" letter-spacing="1.5">LIVE</text>
+  <text x="228" y="90" fill="#BAFF2E" font-family="Inter, Arial, sans-serif" font-size="24" font-weight="700" letter-spacing="1.4">BUILD IN PUBLIC • LIVESTREAM</text>
+
+  <text x="68" y="224" fill="#F7F8FF" font-family="Inter, Arial, sans-serif" font-size="92" font-weight="900" letter-spacing="-5">LET'S BUILD</text>
+  <text x="68" y="326" fill="#BAFF2E" font-family="Inter, Arial, sans-serif" font-size="92" font-weight="900" letter-spacing="-5">SOMETHING</text>
+  <text x="68" y="441" fill="#F7F8FF" font-family="Inter, Arial, sans-serif" font-size="112" font-weight="900" letter-spacing="-6">COOL</text>
+  <text x="74" y="518" fill="#B9BED1" font-family="Inter, Arial, sans-serif" font-size="31" font-weight="400">Ideas → code → launch. Live.</text>
+
+  <rect x="74" y="582" width="428" height="56" rx="28" fill="white" fill-opacity="0.08" stroke="white" stroke-opacity="0.18"/>
+  <text x="100" y="618" fill="#F7F8FF" font-family="Inter, Arial, sans-serif" font-size="21" font-weight="700" letter-spacing="1.6">CODE  •  DESIGN  •  SHIP</text>
+
+  <g filter="url(#shadow)">
+    <rect x="805" y="96" width="404" height="534" rx="46" fill="#8C4BFF" transform="rotate(5 805 96)"/>
+    <rect x="782" y="98" width="408" height="536" rx="46" fill="#BAFF2E" transform="rotate(-4 782 98)"/>
+    <rect x="808" y="86" width="402" height="548" rx="42" fill="#2B203E"/>
+    <g clip-path="url(#photoClip)">
+      <image x="808" y="86" width="402" height="548" preserveAspectRatio="xMidYMid slice" xlink:href="file:///Users/heymike/Projects/heymike/heymike-website/files/avatar-big.png"/>
+    </g>
+    <rect x="810.5" y="88.5" width="397" height="543" rx="39.5" stroke="white" stroke-width="5"/>
+  </g>
+
+  <rect x="920" y="590" width="238" height="56" rx="28" fill="#0B0C14" fill-opacity="0.96" stroke="#BAFF2E" stroke-width="2"/>
+  <text x="949" y="625" fill="white" font-family="Inter, Arial, sans-serif" font-size="22" font-weight="800" letter-spacing="2.2">WITH MIKE</text>
+
+  <path d="M1189 45H1229V85" stroke="#BAFF2E" stroke-width="4" stroke-linecap="round"/>
+  <path d="M91 663H51V623" stroke="#8C4BFF" stroke-width="4" stroke-linecap="round"/>
+</svg>
