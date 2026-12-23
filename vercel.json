@@ -1,5 +1,9 @@
 {
   "cleanUrls": true,
+  "redirects": [
+    { "source": "/factory", "destination": "/", "permanent": true },
+    { "source": "/factory.html", "destination": "/", "permanent": true }
+  ],
   "headers": [
     {
       "source": "/tools/(.*)",
